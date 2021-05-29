@@ -1,0 +1,1 @@
+![ERD-Диаграмма](https://cdn1.savepice.ru/uploads/2021/5/29/4819ee0678fc141d1911daba19fa473a-full.png).
