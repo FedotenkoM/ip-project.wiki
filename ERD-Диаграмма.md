@@ -1,1 +1,1 @@
-![ERD-Диаграмма](https://cdn1.savepice.ru/uploads/2021/5/29/4819ee0678fc141d1911daba19fa473a-full.png)
+![ERD-Диаграмма](https://user-images.githubusercontent.com/84181711/130366627-10e5626a-6738-4ffb-8627-522e338fa8ce.png)
